@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>غِراس | توصيات السماد الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="image/ghiras_logo.png" alt="شعار غِراس">
+                    غِراس
+                </a>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="plants.html">تحديد النباتات</a></li>
+                    <li><a href="disease.html">تشخيص الأمراض</a></li>
+                    <li><a href="fertilizer.html">توصيات السماد</a></li>
+                    <li><a href="tips.html">نصائح زراعية</a></li>
+                    <li><a href="water_management.html">إدارة المياه</a></li>
+                    <li><a href="tracker.html">مدير المشروع</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>نظام توصيات التسميد الذكي</h1>
+
+            <section class="card">
+                <h2>تحليل احتياج النبات للعناصر الغذائية</h2>
+                <p>أدخل عمر النبات وارفع صورة للورقة (اختياري) ليقوم الذكاء الاصطناعي بتحليل اللون وتحديد العناصر
+                    الناقصة.</p>
+
+                <div class="form-group">
+                    <label for="plant-age">عمر النبات (بالأيام):</label>
+                    <input type="number" id="plant-age" placeholder="مثال: 45" value="30">
+                </div>
+
+                <div class="form-group">
+                    <label for="leaf-image">صورة الورقة (لتحليل نقص العناصر):</label>
+                    <input type="file" id="leaf-image" accept="image/*">
+                    <small>يفضل صورة واضحة لورقة متوسطة العمر تحت ضوء طبيعي.</small>
+                </div>
+
+                <div class="form-group">
+                    <button onclick="getFertilizerRecommendation()">احصل على التوصية الذكية</button>
+                </div>
+
+                <div class="results fertilizer-result" id="fertilizer-results" style="display: none;">
+                    <h3>نتائج تحليل التغذية:</h3>
+                    <div id="fertilizer-output">
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

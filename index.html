@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>غِراس | الصفحة الرئيسية - زراعة ذكية بالذكاء الاصطناعي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="image/ghiras_logo.png" alt="شعار غِراس">
+                    غِراس
+                </a>
+                <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="plants.html">تحديد النباتات</a></li>
+                    <li><a href="disease.html">تشخيص الأمراض</a></li>
+                    <li><a href="fertilizer.html">توصيات السماد</a></li>
+                    <li><a href="tips.html">نصائح زراعية</a></li>
+                    <li><a href="water_management.html">إدارة المياه</a></li>
+                    <li><a href="tracker.html">مدير المشروع</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>مستقبلك الزراعي يبدأ هنا: غِراس</h1>
+                    <p class="tagline">منصة الزراعة الذكية المدعومة بالذكاء الاصطناعي لاتخاذ قرارات زراعية أدق وأكثر
+                        إنتاجية.</p>
+                    <a href="#services-start" class="cta-button">ابدأ الزراعة الذكية الآن</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <section class="about-section" id="services-start">
+                <h2>لماذا تختار غِراس؟</h2>
+                <div class="about-points">
+                    <div class="point-card">
+                        <h3>دقة متناهية</h3>
+                        <p>نستخدم نماذج تعلم عميق متقدمة لتحليل الصور والبيانات البيئية لتقديم تشخيصات وتوصيات بثقة
+                            عالية.</p>
+                    </div>
+                    <div class="point-card">
+                        <h3>توفير الموارد</h3>
+                        <p>قلل من الهدر في الأسمدة والمبيدات عن طريق الحصول على الجرعات والتوقيتات المثلى لاحتياجات
+                            نباتك الفعلية.</p>
+                    </div>
+                    <div class="point-card">
+                        <h3>سهولة الاستخدام</h3>
+                        <p>واجهة بسيطة وواضحة تمكنك من الحصول على أحدث التوصيات الزراعية بمجرد ضغطة زر.</p>
+                    </div>
+                </div>
+            </section>
+
+            <h2 class="section-title">استكشف خدماتنا الذكية</h2>
+
+            <section class="services-grid">
+
+                <div class="service-card" onclick="window.location.href='disease.html'">
+                    <h3>تشخيص الأمراض</h3>
+                    <p>أرسل صورة واحصل على تحديد فوري للمرض والعلاج المقترح من الذكاء الاصطناعي.</p>
+                    <a href="disease.html" class="button-link">تشخيص الآن</a>
+                </div>
+
+                <div class="service-card" onclick="window.location.href='fertilizer.html'">
+                    <h3>توصيات السماد</h3>
+                    <p>جرعات مثالية من النيتروجين، الفوسفور، والبوتاسيوم بناءً على حالة نمو النبات.</p>
+                    <a href="fertilizer.html" class="button-link">اطلب التوصية</a>
+                </div>
+
+                <div class="service-card" onclick="window.location.href='plants.html'">
+                    <h3>أنسب النباتات لموقعك</h3>
+                    <p>تحليل فوري لظروف الطقس والمناخ لاقتراح أنسب المحاصيل لمحافظتك.</p>
+                    <a href="plants.html" class="button-link">اكتشف محاصيلك</a>
+                </div>
+
+                <div class="service-card" onclick="window.location.href='tips.html'">
+                    <h3>نصائح زراعية يومية</h3>
+                    <p>إرشادات وتنبيهات مستمرة حول الري، التسميد، والوقاية من الآفات لتجنب المشاكل.</p>
+                    <a href="tips.html" class="button-link">شاهد النصائح</a>
+                </div>
+
+                <div class="service-card" onclick="window.location.href='water_management.html'">
+                    <h3>إدارة المياه والري الذكي</h3>
+                    <p>احصل على توصيات دقيقة بكمية المياه المناسبة لزراعتك بناءً على المحصول ونوع التربة (API جديد).</p>
+                    <a href="water_management.html" class="button-link">احسب احتياجك</a>
+                </div>
+
+                <div class="service-card highlight-card" onclick="window.location.href='tracker.html'">
+                    <h3>مدير المشروع الزراعي الذكي</h3>
+                    <p>أدخل بيانات محاصيلك وتاريخ زراعتها للحصول على جدول مهام يومي وتنبؤات وقائية متقدمة (الميزة
+                        الجبارة).</p>
+                    <a href="tracker.html" class="button-link">بدء المتابعة</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>
+                من تطوير <strong>المبرمج محمد علاوه</strong> (<strong>علاوه كود</strong>) |
+                <a href="https://elawacode.github.io" target="_blank">
+                    elawacode.github.io
+                </a>
+                |
+                <strong>Mohamed Elawa (ElawaCode)</strong>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.querySelector("nav ul");
+            menu.classList.toggle("active");
+        }
+    </script>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
